@@ -1,19 +1,29 @@
-## About me 
+# Samatva Kasat
 
-I'm a computer science freshman at Carnegie Mellon University. I am interested in the field of AI and ML, with some of my key interests being reasoning models and reinforcement Learning.
+CS + AI at Carnegie Mellon (Dec 2027). I work on LLM post-training, reinforcement learning, and inference systems.
 
-### My projects:
+Most recently, I was an SDE intern on the LLM inference engine at **Amazon AGI Foundations**, where I implemented parallel-drafting speculative decoding for Nova 2 Lite. It cut time per output token by 24% at lower speculation depths and up to 55% at higher ones.
 
-  - **Past Pilot**: An Ed-tech platform for managing academic resources like past papers, with private key-based storage and NLP integration for easy search for similar or specific questions using cosine similarity.
-  
-  - **Ultimate tic-tac-toe:** Minimax, AlphaZero implementation for Ultimate-tic-tac-toe along with a trained model that can be played against.
+[LinkedIn](https://linkedin.com/in/samatva) · [Hugging Face](https://huggingface.co/samkas125)
 
-  - **legal-sentence-classification**: Fine-tuned `bert-large-cased` model (334M params) for classifying legal sentences into rhetorical roles.
+## Post-training and RL
 
-  - **Flowify**: A platform for video summarization and visualization. Converts an uploaded video to an expandable and editable flowchart of different themes/topics discussed in the video.
-  
-  - **Lexicon Legends:** A real-time, word-based, 2 player PvP game made using NLP sentence-transformers.
-  
-  - **Single solution constraint solver:** Linear algebra based solver in C++ for single solution settings using matrix construction and row reduction. Step-by-step visualization included for minesweeper example.
-  
-  - **Autoencoder Visualizer:** A visualization of visual autoencoders. Shows input image, reconstructed image, as well as relative position and distance between images in the latent space.
+**[lfm-clarify](https://github.com/samkas125/lfm-clarify)**: LoRA fine-tuning of a 1.2B model to ask a clarifying question when a tool call is ambiguous, and to act when it isn't. Success on ambiguous requests went from 6% to 89% on held-out synthetic requests, and from 12% to 70% on unseen tool domains. The [model](https://huggingface.co/samkas125/LFM2.5-1.2B-Clarify), [12K-example dataset](https://huggingface.co/datasets/samkas125/ask-vs-guess), and evaluator are public.
+
+**[MCTS_LLM](https://github.com/samkas125/MCTS_LLM)**: A self-improvement pipeline for math reasoning. Tree search over a vLLM-served model generates step-by-step traces, and the search values feed into GRPO rewards.
+
+**[ultimate-tictactoe](https://github.com/samkas125/ultimate-tictactoe)**: AlphaZero-style self-play with MCTS, plus a minimax agent. You can play against the trained model.
+
+**[legal-sentence-classification](https://github.com/samkas125/legal-sentence-classification)**: BERT-large fine-tuned to classify legal sentences by rhetorical role, with 89% accuracy. The [model](https://huggingface.co/samkas125/bert-large-legal-sentence-classification) is on Hugging Face.
+
+## Systems and inference
+
+**Tracing graph compiler and CUDA code generator** (CMU 10-414, code not public): A ~20k-line, torch.compile-style compiler with SSA passes, operator and attention fusion, a static memory planner, and CUDA Graphs. It runs 10–41× faster than the uncompiled framework on a T4.
+
+**[flashindex](https://github.com/samkas125/flashindex)**: An HNSW vector index in C++ with SIMD distance kernels, a custom allocator, and Python bindings.
+
+**[HTM_simulator](https://github.com/samkas125/HTM_simulator)**: A hardware transactional memory simulator with performance analysis.
+
+## Tools
+
+Python, C++, CUDA, PyTorch, Hugging Face (Transformers, PEFT), vLLM, NVIDIA Nsight Systems
