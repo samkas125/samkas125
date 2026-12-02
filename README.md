@@ -1,8 +1,8 @@
 # Samatva Kasat
 
-CS + AI at Carnegie Mellon (Dec 2027). I work on LLM post-training, reinforcement learning, and inference systems.
+CS + AI at Carnegie Mellon (Dec 2027). I'm interested in LLM post-training, reinforcement learning, and inference systems.
 
-Most recently, I was an SDE intern on the LLM inference engine at **Amazon AGI Foundations**, where I implemented parallel-drafting speculative decoding for Nova 2 Lite. It cut time per output token by 24% at lower speculation depths and up to 55% at higher ones.
+Most recently, I was an SDE intern on the LLM inference engine at **Amazon AGI Foundations**, where I implemented parallel-drafting speculative decoding, significantly cutting time per output token.
 
 [LinkedIn](https://linkedin.com/in/samatva) · [Hugging Face](https://huggingface.co/samkas125)
 
@@ -22,7 +22,7 @@ Most recently, I was an SDE intern on the LLM inference engine at **Amazon AGI F
 
 **[flashindex](https://github.com/samkas125/flashindex)**: An HNSW vector index in C++ with SIMD distance kernels, a custom allocator, and Python bindings.
 
-**[HTM_simulator](https://github.com/samkas125/HTM_simulator)**: A hardware transactional memory simulator with performance analysis.
+**[HTM_simulator](https://github.com/samkas125/HTM_simulator)**: A hardware transactional memory simulator built at CMU with performance analysis.
 
 ## Tools
 
